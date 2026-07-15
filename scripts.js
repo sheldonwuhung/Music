@@ -5,7 +5,7 @@ const guitarAudioFiles = [
     'that band intro - bocchitherock.mp3',
     'main actor - minami.mp3',
     'spy x family opening.mp3',
-    'flashbacker - bocchitherock.mp3',
+    '理想三旬 - 陈鸿宇.mp3',
     'despair.mp3',
     'peaceful sleep - nier.mp3',
 ];
